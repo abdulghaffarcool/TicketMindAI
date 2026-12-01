@@ -195,8 +195,6 @@ The instructions below assume Windows PowerShell.
 
 ### 1. Clone the repository
 
-Replace the placeholder with the actual URL after publishing the repository to GitHub.
-
 ```powershell
 git clone https://github.com/abdulghaffarcool/TicketMindAI.git
 cd TicketMindAI
